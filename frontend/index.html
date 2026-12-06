@@ -1,19 +1,66 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/msc-favicon.png" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MSC Woundcare</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f8fb"><title>MSC Woundcare · Frontend Preview</title>
+<style>
+:root{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#15253a;background:#f6f8fb}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px}
+.app{min-height:100vh;display:grid;grid-template-columns:235px 1fr}
+.sidebar{background:#10283b;color:#d7e5ec;padding:24px 16px;display:flex;flex-direction:column;gap:30px}
+.brand{display:flex;align-items:center;gap:12px;padding:0 8px;color:white}
+.mark{width:38px;height:38px;border-radius:12px;background:#21b7a4;display:grid;place-items:center;font-weight:800}
+.brandname{font-size:16px;font-weight:700}.sub{font-size:11px;color:#9fb5c2;margin-top:3px}
+.navlabel{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#83a0b0;padding:0 12px;margin-bottom:8px}
+nav{display:grid;gap:5px}nav button{border:0;background:transparent;color:#b8cbd5;text-align:left;padding:11px 12px;border-radius:9px;font:inherit;cursor:pointer}
+nav button:hover,nav button.active{background:#1d3d52;color:white}
+.note{margin-top:auto;border:1px solid #2b4b60;background:#18384c;padding:13px;border-radius:10px;font-size:11px;line-height:1.5}
+main{min-width:0}.topbar{height:70px;background:white;border-bottom:1px solid #e8edf2;display:flex;align-items:center;justify-content:space-between;padding:0 32px}
+.crumb{font-size:12px;color:#8391a1}.pill{border-radius:99px;background:#fff7df;color:#8c6500;border:1px solid #f3e2a7;padding:7px 11px;font-size:11px;font-weight:700}
+.content{max-width:1400px;margin:auto;padding:30px 34px 44px}.heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+.eyebrow{font-size:12px;color:#168779;font-weight:700}h1{font-size:27px;margin:6px 0}p{color:#7d8b99;margin:0;font-size:13px}
+.primary{background:#168f83;border:0;border-radius:8px;color:white;padding:11px 15px;font-weight:650;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:18px}.card{background:white;border:1px solid #e8edf2;border-radius:12px;padding:19px;box-shadow:0 3px 12px #1e354508}
+.metric{font-size:12px;color:#748292}.value{font-size:29px;font-weight:700;margin:12px 0 5px}.foot{font-size:11px;color:#8492a0}.foot b{color:#168779}
+.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-bottom:18px}.title{font-size:14px;font-weight:700}.desc{font-size:11px;color:#8794a1;margin-top:5px}
+.bars{height:150px;display:flex;align-items:end;justify-content:space-around;gap:12px;padding-top:20px}.day{display:flex;flex-direction:column;align-items:center;gap:8px;flex:1;color:#8593a0;font-size:10px}
+.barset{height:115px;display:flex;align-items:end;gap:4px}.bar{width:13px;border-radius:4px 4px 0 0;background:#21b7a4}.bar.alt{background:#a9ded5}
+.progress{display:grid;gap:20px;margin-top:24px}.row{display:grid;grid-template-columns:1fr 30px;gap:8px;font-size:12px}.track{grid-column:1/3;height:7px;border-radius:9px;background:#edf1f4}.fill{height:100%;border-radius:9px;background:#21b7a4}.amber{background:#e6b950}.blue{background:#6b9de4}
+.tablecard{background:white;border:1px solid #e8edf2;border-radius:12px;overflow:hidden}.tablehead{padding:18px 20px;border-bottom:1px solid #edf0f3}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:600px;text-align:left;font-size:12px}th,td{padding:13px 20px;border-bottom:1px solid #f0f2f4}th{color:#788694;font-size:10px;text-transform:uppercase;letter-spacing:.06em}td{color:#415266}.status{border-radius:20px;padding:5px 8px;background:#fff5df;color:#98700b}.approved{background:#e8f6ef;color:#31805b}.draft{background:#eef2f6;color:#69788a}.disclaimer{padding:13px 20px;font-size:11px;color:#778697}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#10283b;color:white;border-radius:9px;padding:12px 16px;font-size:12px;transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+@media(max-width:620px){.app{grid-template-columns:1fr}.sidebar{padding:15px;gap:15px}.sidebar .note,.navlabel{display:none}nav{grid-template-columns:repeat(3,1fr)}nav button{padding:9px 7px;font-size:11px;text-align:center}.topbar{padding:0 16px}.content{padding:22px 15px}.heading{align-items:flex-start;flex-direction:column}h1{font-size:22px}}
+</style>
 </head>
 <body>
-  <div id="root">
-    <main style="max-width: 680px; margin: 12vh auto; padding: 24px; font: 16px/1.6 system-ui, sans-serif; color: #172033;">
-      <h1>MSC Woundcare setup is incomplete</h1>
-      <p>The app could not start because production API and Microsoft Entra settings are missing from Vercel.</p>
-      <p>Configure <code>VITE_APP_APIURL</code>, <code>VITE_CLIENT_ID</code>, <code>VITE_AUTHORITY</code>, <code>VITE_SIGNUP_SIGNIN</code>, and <code>VITE_LOGIN_SCOPE</code>, then redeploy.</p>
-    </main>
-  </div>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
-</html>
+<div class="app"><aside class="sidebar">
+<div class="brand"><div class="mark">MSC</div><div><div class="brandname">MSC Woundcare</div><div class="sub">Prior Authorization Portal</div></div></div>
+<div><div class="navlabel">Workspace</div><nav aria-label="Main navigation">
+<button class="active" data-label="Dashboard">▦ &nbsp; Dashboard</button><button data-label="Authorizations">▤ &nbsp; Authorizations</button><button data-label="Products">◇ &nbsp; Products</button><button data-label="Patients">◎ &nbsp; Patients</button><button data-label="Settings">⚙ &nbsp; Settings</button>
+</nav></div><div class="note"><strong>Frontend preview</strong><br>Navigation and layout preview only. Sign-in, API, and live records are not connected.</div>
+</aside><main><header class="topbar"><div class="crumb">Workspace / <strong id="crumb">Dashboard</strong></div><span class="pill">SAMPLE DATA · PREVIEW</span></header>
+<div class="content"><div class="heading"><div><div class="eyebrow">Overview</div><h1 id="pageTitle">Prior authorization dashboard</h1><p>A visual preview of the woundcare authorization workspace.</p></div><button class="primary" id="newRequest">＋ New authorization</button></div>
+<section class="cards" aria-label="Sample summary metrics">
+<article class="card"><div class="metric">Active authorizations</div><div class="value">24</div><div class="foot"><b>+4</b> this week · sample</div></article>
+<article class="card"><div class="metric">Awaiting decision</div><div class="value">8</div><div class="foot">Across all sample requests</div></article>
+<article class="card"><div class="metric">Approved this month</div><div class="value">12</div><div class="foot">75% sample approval rate</div></article>
+<article class="card"><div class="metric">Needs attention</div><div class="value">4</div><div class="foot">Sample items needing review</div></article>
+</section>
+<section class="grid"><article class="card"><div class="title">Authorization activity</div><div class="desc">Illustrative weekly activity</div><div class="bars">
+<div class="day"><div class="barset"><i class="bar" style="height:44%"></i><i class="bar alt" style="height:28%"></i></div>Mon</div><div class="day"><div class="barset"><i class="bar" style="height:62%"></i><i class="bar alt" style="height:38%"></i></div>Tue</div><div class="day"><div class="barset"><i class="bar" style="height:50%"></i><i class="bar alt" style="height:33%"></i></div>Wed</div><div class="day"><div class="barset"><i class="bar" style="height:82%"></i><i class="bar alt" style="height:46%"></i></div>Thu</div><div class="day"><div class="barset"><i class="bar" style="height:68%"></i><i class="bar alt" style="height:40%"></i></div>Fri</div><div class="day"><div class="barset"><i class="bar" style="height:36%"></i><i class="bar alt" style="height:24%"></i></div>Sat</div></div></article>
+<article class="card"><div class="title">Request status</div><div class="desc">Sample distribution</div><div class="progress"><div class="row"><span>In review</span><strong>8</strong><div class="track"><div class="fill amber" style="width:34%"></div></div></div><div class="row"><span>Approved</span><strong>12</strong><div class="track"><div class="fill" style="width:52%"></div></div></div><div class="row"><span>Draft</span><strong>4</strong><div class="track"><div class="fill blue" style="width:18%"></div></div></div></div></article></section>
+<section class="tablecard"><div class="tablehead"><div class="title">Recent authorizations</div><div class="desc">Fictional sample entries for layout preview</div></div><div class="tablewrap"><table><thead><tr><th>Request</th><th>Product</th><th>Submitted</th><th>Status</th><th>Last update</th></tr></thead><tbody>
+<tr><td>Sample request 001</td><td>Wound dressing kit</td><td>Today</td><td><span class="status">In review</span></td><td>Today</td></tr>
+<tr><td>Sample request 002</td><td>Compression therapy</td><td>Yesterday</td><td><span class="status approved">Approved</span></td><td>Yesterday</td></tr>
+<tr><td>Sample request 003</td><td>Negative pressure supplies</td><td>Jun 04</td><td><span class="status draft">Draft</span></td><td>Jun 04</td></tr>
+<tr><td>Sample request 004</td><td>Advanced wound dressing</td><td>Jun 03</td><td><span class="status">In review</span></td><td>Jun 05</td></tr>
+</tbody></table></div><div class="disclaimer">All counts and records are fictional placeholders. No API or patient records are connected.</div></section></div></main></div>
+<div class="toast" id="toast" role="status" aria-live="polite">Preview only — live data and actions will be connected later.</div>
+<script>
+const toast=document.getElementById('toast');let timer;
+function previewMessage(){toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),2600)}
+document.querySelectorAll('nav button').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(item=>item.classList.remove('active'));button.classList.add('active');const label=button.dataset.label;document.getElementById('crumb').textContent=label;document.querySelector('.eyebrow').textContent=label==='Dashboard'?'Overview':'Preview';document.getElementById('pageTitle').textContent=label==='Dashboard'?'Prior authorization dashboard':label;previewMessage()}));
+document.getElementById('newRequest').addEventListener('click',previewMessage);
+</script>
+</body></html>
