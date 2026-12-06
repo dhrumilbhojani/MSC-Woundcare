@@ -1,0 +1,16 @@
+﻿CREATE TABLE [dbo].[UserFacilityMappings]
+(
+	Id BIGINT IDENTITY(1,1) PRIMARY KEY,
+    UnqGUID UNIQUEIDENTIFIER NOT NULL DEFAULT NEWID(),
+    FacilityId BIGINT NOT NULL,
+    UserRoleId BIGINT NOT NULL,
+    IsActive BIT NOT NULL DEFAULT 1,
+    CreatedBy UNIQUEIDENTIFIER NULL,
+    CreatedOn DATETIME NOT NULL DEFAULT GETUTCDATE(),
+    [UpdatedBy] UNIQUEIDENTIFIER NULL,
+    UpdatedOn DATETIME NULL,
+    IsDeleted BIT NOT NULL DEFAULT 0,
+
+    CONSTRAINT FK_UserFacilityMappings_Facilities FOREIGN KEY (FacilityId) REFERENCES Facilities(Id),
+    CONSTRAINT FK_UserFacilityMappings_UserRoles FOREIGN KEY (UserRoleId) REFERENCES UserRoles(Id)
+)

@@ -1,0 +1,93 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Business", "Business", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoundcarePriorAuth.Business", "Business\WoundcarePriorAuth.Business\WoundcarePriorAuth.Business.csproj", "{05F28EB0-C220-4DCB-AF8B-86AEAB41BC1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoundcarePriorAuth.Business.Contracts", "Business\WoundcarePriorAuth.Business.Contracts\WoundcarePriorAuth.Business.Contracts.csproj", "{9D3D1B73-BA2A-4F7C-9F77-7F2C28C2A644}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoundcarePriorAuth.Business.Manager", "Business\WoundcarePriorAuth.Business.Manager\WoundcarePriorAuth.Business.Manager.csproj", "{A57F6B7A-A2CA-44D9-8679-90C8FD7CE6F7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{BD61195A-FF82-48A9-ACA7-BD3467E20F32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoundcarePriorAuth.Common", "Common\WoundcarePriorAuth.Common\WoundcarePriorAuth.Common.csproj", "{2FC09C7C-3AF9-4D9B-9440-8A28E361D123}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Resources", "Resources", "{F561149C-CF65-4C5D-B15C-2FF687BA7C47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoundcarePriorAuth.Data", "Resources\WoundcarePriorAuth.Data\WoundcarePriorAuth.Data.csproj", "{83E2F8F0-D358-4097-8045-28EBC9262895}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoundcarePriorAuth.Data.Contracts", "Resources\WoundcarePriorAuth.Data.Contracts\WoundcarePriorAuth.Data.Contracts.csproj", "{F8AF0DC4-DAC4-45D4-928A-331CF3F67D49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoundcarePriorAuth.DataRepository", "Resources\WoundcarePriorAuth.DataRepository\WoundcarePriorAuth.DataRepository.csproj", "{2CDA9F08-0415-4294-8B2D-8F25DCFE9FEF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoundcarePriorAuth.API", "WoundcarePriorAuth.API\WoundcarePriorAuth.API.csproj", "{65D56FD6-E783-4C65-9256-2BA00919B218}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Database", "Database", "{032052EF-0B89-488D-AD91-EF58140C7545}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "WoundcareDB", "Database\WoundcareDB\WoundcareDB.sqlproj", "{655B29CA-4D09-48C4-A124-9BE2DAD8A9FA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05F28EB0-C220-4DCB-AF8B-86AEAB41BC1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05F28EB0-C220-4DCB-AF8B-86AEAB41BC1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05F28EB0-C220-4DCB-AF8B-86AEAB41BC1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05F28EB0-C220-4DCB-AF8B-86AEAB41BC1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D3D1B73-BA2A-4F7C-9F77-7F2C28C2A644}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D3D1B73-BA2A-4F7C-9F77-7F2C28C2A644}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D3D1B73-BA2A-4F7C-9F77-7F2C28C2A644}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D3D1B73-BA2A-4F7C-9F77-7F2C28C2A644}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A57F6B7A-A2CA-44D9-8679-90C8FD7CE6F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A57F6B7A-A2CA-44D9-8679-90C8FD7CE6F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A57F6B7A-A2CA-44D9-8679-90C8FD7CE6F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A57F6B7A-A2CA-44D9-8679-90C8FD7CE6F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FC09C7C-3AF9-4D9B-9440-8A28E361D123}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FC09C7C-3AF9-4D9B-9440-8A28E361D123}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FC09C7C-3AF9-4D9B-9440-8A28E361D123}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FC09C7C-3AF9-4D9B-9440-8A28E361D123}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83E2F8F0-D358-4097-8045-28EBC9262895}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83E2F8F0-D358-4097-8045-28EBC9262895}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83E2F8F0-D358-4097-8045-28EBC9262895}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83E2F8F0-D358-4097-8045-28EBC9262895}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8AF0DC4-DAC4-45D4-928A-331CF3F67D49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8AF0DC4-DAC4-45D4-928A-331CF3F67D49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8AF0DC4-DAC4-45D4-928A-331CF3F67D49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8AF0DC4-DAC4-45D4-928A-331CF3F67D49}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CDA9F08-0415-4294-8B2D-8F25DCFE9FEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CDA9F08-0415-4294-8B2D-8F25DCFE9FEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CDA9F08-0415-4294-8B2D-8F25DCFE9FEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CDA9F08-0415-4294-8B2D-8F25DCFE9FEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65D56FD6-E783-4C65-9256-2BA00919B218}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65D56FD6-E783-4C65-9256-2BA00919B218}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65D56FD6-E783-4C65-9256-2BA00919B218}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65D56FD6-E783-4C65-9256-2BA00919B218}.Release|Any CPU.Build.0 = Release|Any CPU
+		{655B29CA-4D09-48C4-A124-9BE2DAD8A9FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{655B29CA-4D09-48C4-A124-9BE2DAD8A9FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{655B29CA-4D09-48C4-A124-9BE2DAD8A9FA}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{655B29CA-4D09-48C4-A124-9BE2DAD8A9FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{655B29CA-4D09-48C4-A124-9BE2DAD8A9FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{655B29CA-4D09-48C4-A124-9BE2DAD8A9FA}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{05F28EB0-C220-4DCB-AF8B-86AEAB41BC1D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9D3D1B73-BA2A-4F7C-9F77-7F2C28C2A644} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A57F6B7A-A2CA-44D9-8679-90C8FD7CE6F7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2FC09C7C-3AF9-4D9B-9440-8A28E361D123} = {BD61195A-FF82-48A9-ACA7-BD3467E20F32}
+		{83E2F8F0-D358-4097-8045-28EBC9262895} = {F561149C-CF65-4C5D-B15C-2FF687BA7C47}
+		{F8AF0DC4-DAC4-45D4-928A-331CF3F67D49} = {F561149C-CF65-4C5D-B15C-2FF687BA7C47}
+		{2CDA9F08-0415-4294-8B2D-8F25DCFE9FEF} = {F561149C-CF65-4C5D-B15C-2FF687BA7C47}
+		{655B29CA-4D09-48C4-A124-9BE2DAD8A9FA} = {032052EF-0B89-488D-AD91-EF58140C7545}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1E0423A0-2C5D-4EA4-8D47-B10A48B85EB3}
+	EndGlobalSection
+EndGlobal

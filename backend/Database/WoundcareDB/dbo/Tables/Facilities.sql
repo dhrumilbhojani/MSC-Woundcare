@@ -1,0 +1,33 @@
+﻿CREATE TABLE [dbo].[Facilities]
+(
+	Id BIGINT IDENTITY(1,1) PRIMARY KEY,
+    UnqGUID UNIQUEIDENTIFIER NOT NULL DEFAULT NEWID(),
+    OrganizationId BIGINT NOT NULL,
+    WhiteLabelId BIGINT NOT NULL,
+    Name nvarchar(200) NOT NULL,
+    FacilityType nvarchar(15) NULL,
+    CountryId BIGINT NOT NULL,
+    StateId BIGINT NOT NULL,
+    Address nvarchar(MAX) NULL,
+    City nvarchar(100) NULL,
+    Zipcode nvarchar(15) NULL,
+    FacilityPhoneNo nvarchar(15) NULL,
+    FacilityEmail nvarchar(100) NULL,
+    FacilityContactName nvarchar(100) NULL,
+    FacilityContactPhoneNo nvarchar(15) NULL,
+    FacilityContactEmail nvarchar(100) NULL,
+    FacilityContactFax nvarchar(100) NULL,
+    AdditionalInformation nvarchar(MAX) NULL,
+    IsDeleted BIT NOT NULL DEFAULT 0,
+    IsActive BIT NOT NULL DEFAULT 1,
+    CreatedBy UNIQUEIDENTIFIER NULL,
+    CreatedOn DATETIME NOT NULL DEFAULT GETUTCDATE(),
+    [UpdatedBy] UNIQUEIDENTIFIER NULL,
+    UpdatedOn DATETIME NULL,
+    [FacilityFHIRId] NVARCHAR (100)   NULL,
+
+    CONSTRAINT FK_Facilities_Organizations FOREIGN KEY (OrganizationId) REFERENCES Organizations(Id),
+    CONSTRAINT FK_Facilities_WhiteLabels FOREIGN KEY (WhiteLabelId) REFERENCES WhiteLabels(Id),
+    CONSTRAINT FK_Facilities_Countries FOREIGN KEY (CountryId) REFERENCES Countries(Id),
+    CONSTRAINT FK_Facilities_States FOREIGN KEY (StateId) REFERENCES States(Id)
+)

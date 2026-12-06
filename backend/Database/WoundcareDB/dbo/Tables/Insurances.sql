@@ -1,0 +1,16 @@
+﻿CREATE TABLE [dbo].[Insurances]
+(
+	[Id] BIGINT NOT NULL, 
+    [UnqGUID] UNIQUEIDENTIFIER NOT NULL DEFAULT NEWID(), 
+    [WhiteLabelId] BIGINT NOT NULL, 
+    [Name] NVARCHAR(100) NULL, 
+    [PhoneNo] NVARCHAR(20) NULL,
+    [IsActive] BIT NOT NULL DEFAULT 1, 
+    [IsDeleted] BIT NOT NULL DEFAULT 0, 
+    [CreatedBy] UNIQUEIDENTIFIER NULL, 
+    [CreatedOn] DATETIME NOT NULL DEFAULT (GETUTCDATE()), 
+    [UpdatedBy] UNIQUEIDENTIFIER NULL, 
+    [UpdatedOn] DATETIME NULL,
+    CONSTRAINT PK_Insurance PRIMARY KEY(Id), 
+    CONSTRAINT [FK_Insurances_WhiteLabel] FOREIGN KEY ([WhiteLabelId]) REFERENCES [WhiteLabels]([id])
+)

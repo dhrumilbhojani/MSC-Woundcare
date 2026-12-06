@@ -1,0 +1,18 @@
+﻿CREATE TABLE [dbo].[OrderHistoryManagements]
+(
+	Id BIGINT IDENTITY(1,1) PRIMARY KEY,
+    UnqGUID UNIQUEIDENTIFIER NOT NULL,
+    OrderId BIGINT NOT NULL,   -- FK → Orders table
+    Comment NVARCHAR(MAX) NULL,
+    Status VARCHAR(100) NULL,
+    IsEmailSendToProvider BIT NOT NULL DEFAULT 0,
+    IsEmailSendToAdmin BIT NOT NULL DEFAULT 0,
+    HistoryStatement NVARCHAR(MAX) NULL,
+    IsActive BIT NOT NULL DEFAULT 1,
+    CreatedBy UNIQUEIDENTIFIER NULL,
+    CreatedOn DATETIME NOT NULL DEFAULT GETDATE(),
+    UpdatedBy UNIQUEIDENTIFIER NULL,
+    UpdatedOn DATETIME NULL,
+    IsDeleted BIT NOT NULL DEFAULT 0,
+    CONSTRAINT FK_OrderHistoryManagement_Orders FOREIGN KEY (OrderId) REFERENCES Orders(Id)
+)

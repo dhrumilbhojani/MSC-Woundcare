@@ -1,0 +1,15 @@
+﻿CREATE TABLE [dbo].[OperationPermissions]
+(
+	[Id] BIGINT IDENTITY(1,1) PRIMARY KEY,
+    [UnqGUID] UNIQUEIDENTIFIER NOT NULL DEFAULT NEWID(),
+    [WhiteLabelId] BIGINT NOT NULL FOREIGN KEY REFERENCES [dbo].[WhiteLabels]([Id]),
+    [OperationName] NVARCHAR(100) NOT NULL,
+    [OperationDescription] NVARCHAR(1000) NULL,
+    [RoleId] BIGINT NOT NULL FOREIGN KEY REFERENCES [dbo].[Roles]([Id]),
+    [MenuId] BIGINT NULL FOREIGN KEY REFERENCES [dbo].[Menus]([Id]),
+    [CreatedBy] UNIQUEIDENTIFIER NULL,
+    [CreatedOn] DATETIME NOT NULL DEFAULT (GETUTCDATE()),
+    [UpdatedBy] UNIQUEIDENTIFIER NULL,
+    [UpdatedOn] DATETIME NULL,
+    [IsDeleted] BIT NOT NULL DEFAULT (0)
+)

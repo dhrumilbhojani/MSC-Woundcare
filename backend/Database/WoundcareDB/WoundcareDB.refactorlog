@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="fa2f0282-1805-4d2f-ab66-e7af02df1427" ChangeDateTime="11/07/2025 05:44:19">
+    <Property Name="ElementName" Value="[dbo].[Organizations].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Organizations]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="7e7eab88-a9ec-41b8-adb8-3eb3019d06d8" ChangeDateTime="11/07/2025 06:02:26">
+    <Property Name="ElementName" Value="[dbo].[Facilities].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Facilities]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e9b648d2-3f8d-427e-8594-2b7e1506d5fa" ChangeDateTime="11/07/2025 06:02:35">
+    <Property Name="ElementName" Value="[dbo].[Menus].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Menus]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="50961008-83da-43b0-858d-82457df578c9" ChangeDateTime="11/07/2025 06:02:42">
+    <Property Name="ElementName" Value="[dbo].[Manufacturers].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Manufacturers]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="4bd1fc5c-daf0-4002-8636-9acde5e99f3d" ChangeDateTime="11/07/2025 06:02:49">
+    <Property Name="ElementName" Value="[dbo].[Countries].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Countries]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="9af8ded9-eac3-4b51-b75c-7feec1e59391" ChangeDateTime="11/07/2025 06:03:05">
+    <Property Name="ElementName" Value="[dbo].[OperationPermissions].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[OperationPermissions]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="94891192-908d-43a0-af5e-45466f2ab21b" ChangeDateTime="11/07/2025 06:03:17">
+    <Property Name="ElementName" Value="[dbo].[Providers].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Providers]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="4be3c06c-b4fa-437e-9044-bd1f91a493d7" ChangeDateTime="11/07/2025 06:03:24">
+    <Property Name="ElementName" Value="[dbo].[RoleAccessRights].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[RoleAccessRights]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="12a9bba6-c6bc-4c83-bbad-6dfd5ea5c151" ChangeDateTime="11/07/2025 06:03:33">
+    <Property Name="ElementName" Value="[dbo].[States].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[States]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="f88f0232-5428-4b93-820a-7f77c3a19f11" ChangeDateTime="11/07/2025 06:03:48">
+    <Property Name="ElementName" Value="[dbo].[UserFacilityMappings].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[UserFacilityMappings]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="6328781a-e1a3-4ac4-a61e-1a87f8f75dff" ChangeDateTime="11/07/2025 06:03:55">
+    <Property Name="ElementName" Value="[dbo].[UserInvitations].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[UserInvitations]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="eec43d94-1d82-4efe-827d-2b4ef08e493a" ChangeDateTime="11/07/2025 06:04:00">
+    <Property Name="ElementName" Value="[dbo].[UserRoles].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[UserRoles]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ee83489e-3d4c-48b2-9216-2f5bccdc436b" ChangeDateTime="11/10/2025 11:57:05">
+    <Property Name="ElementName" Value="[dbo].[WoundTypesICDCodeMappings].[WoundCodeId]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[WoundTypesICDCodeMappings]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ICDCodeId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="c812085d-e20e-49c2-8810-210f9c765072" ChangeDateTime="11/11/2025 04:39:11">
+    <Property Name="ElementName" Value="[dbo].[Organizations].[IndividualOrGroupNPINumber]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Organizations]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="NPINumber" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="4b2d1455-92f8-4aef-a47b-18d3811eb213" ChangeDateTime="11/11/2025 10:20:19">
+    <Property Name="ElementName" Value="[dbo].[ProductSizeMappings].[Is]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[ProductSizeMappings]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="IsDeleted" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="347a89c2-5e62-4610-ade3-19f2c8b64777" ChangeDateTime="11/20/2025 12:52:02">
+    <Property Name="ElementName" Value="[dbo].[Order].[UpdatedBt]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Order]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="afe6b07d-082c-4a22-9ac6-12e3fdeb5d3c" ChangeDateTime="11/20/2025 13:06:04">
+    <Property Name="ElementName" Value="[dbo].[FK_Order_ToTable]" />
+    <Property Name="ElementType" Value="SqlForeignKeyConstraint" />
+    <Property Name="ParentElementName" Value="[dbo].[Order]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="[FK_Order_Facilities]" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ee0b507d-3e72-4194-9c2e-be1e2ddb4cf5" ChangeDateTime="11/21/2025 11:27:39">
+    <Property Name="ElementName" Value="[dbo].[OrderProductItems].[Quantity]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[OrderProductItems]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ProductSizeMappingId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="15d16e3d-1363-4bac-aea1-ea44c7a8e71a" ChangeDateTime="11/21/2025 11:29:51">
+    <Property Name="ElementName" Value="[dbo].[OrderProductItems].[NetAmount]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[OrderProductItems]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="NetAmt" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="170ae299-06fb-42e3-bd2a-d49565f689ea" ChangeDateTime="11/24/2025 11:20:34">
+    <Property Name="ElementName" Value="[dbo].[FK_TemplateTagDetails_]" />
+    <Property Name="ElementType" Value="SqlForeignKeyConstraint" />
+    <Property Name="ParentElementName" Value="[dbo].[TemplateTagDetails]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="[FK_TemplateTagDetails_EmailTemplates]" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="461000bc-e43f-4a51-af92-0939e2ba4781" ChangeDateTime="12/09/2025 04:42:07">
+    <Property Name="ElementName" Value="[dbo].[OrderHistoryManagements].[UpdateBy]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[OrderHistoryManagements]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="UpdatedBy" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="974f47d0-40cf-4992-94c9-1ae1657f0cfd" ChangeDateTime="12/18/2025 05:27:16">
+    <Property Name="ElementName" Value="[dbo].[Orders].[EpisodId]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Orders]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="EpisodeId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="d22db0c5-1cb1-4975-9bf4-882089e02c3a" ChangeDateTime="12/24/2025 05:07:10">
+    <Property Name="ElementName" Value="[dbo].[WhiteLabels].[CCEmail]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[WhiteLabels]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="BCCEmailAddress" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="79fada7d-9a2c-4482-9e8f-be9d25cf4b6f" ChangeDateTime="12/24/2025 05:07:20">
+    <Property Name="ElementName" Value="[dbo].[WhiteLabels].[BCCEmail]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[WhiteLabels]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="CCEmailAddress" />
+  </Operation>
+</Operations>

@@ -1,0 +1,14 @@
+﻿CREATE TABLE [dbo].[Roles]
+(
+	[Id] BIGINT IDENTITY(1,1) PRIMARY KEY,
+    [UnqGUID] UNIQUEIDENTIFIER NOT NULL DEFAULT NEWID(),
+    [WhiteLabelId] bigint NOT NULL FOREIGN KEY REFERENCES [dbo].[WhiteLabels]([Id]),
+    [RoleName] NVARCHAR(100) NOT NULL,
+    [Description] NVARCHAR(200) NULL,
+    [CreatedBy] UNIQUEIDENTIFIER NULL,
+    [CreatedOn] DATETIME NOT NULL DEFAULT (GETUTCDATE()),
+    [IsActive] BIT NOT NULL DEFAULT (1),
+    [UpdatedBy] UNIQUEIDENTIFIER NULL,
+    [UpdatedOn] DATETIME NULL,
+    [IsDeleted] BIT NOT NULL DEFAULT (0)
+)

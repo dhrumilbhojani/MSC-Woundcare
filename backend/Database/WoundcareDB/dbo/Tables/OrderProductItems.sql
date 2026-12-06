@@ -1,0 +1,27 @@
+﻿CREATE TABLE [dbo].[OrderProductItems]
+(
+	[Id] BIGINT IDENTITY (1, 1) NOT NULL,
+    [UnqGUID] UNIQUEIDENTIFIER NOT NULL DEFAULT NEWID(), 
+    [OrderId] BIGINT NOT NULL, 
+    [ProductId] BIGINT NOT NULL, 
+    [ProductSizeMappingId] BIGINT NOT NULL, 
+    [Quantity] INT NOT NULL, 
+    [SizeDesc] NVARCHAR(50) NULL, 
+    [ProductItemFHIRId] NVARCHAR(100) NULL, 
+    [SizeUnit] NVARCHAR(20) NULL, 
+    [Price] DECIMAL(18, 2) NULL, 
+    [Area] DECIMAL(18, 2) NULL, 
+    [NetAmt] DECIMAL(18, 2) NULL, 
+    [DiscountPer] DECIMAL(5, 2) NULL, 
+    [DiscountAmt] DECIMAL(18, 2) NULL, 
+    [GrossAmt] DECIMAL(18, 2) NULL,
+    [IsDeleted] BIT DEFAULT 0 NOT NULL,
+    [CreatedBy] UNIQUEIDENTIFIER NULL, 
+    [CreatedOn] DATETIME NOT NULL DEFAULT GETUTCDATE(), 
+    [UpdatedBy] UNIQUEIDENTIFIER NULL, 
+    [UpdatedOn] DATETIME NULL,
+    CONSTRAINT PK_OrderProductItems PRIMARY KEY(Id), 
+    CONSTRAINT [FK_OrderProductItems_Order] FOREIGN KEY ([OrderId]) REFERENCES [Orders]([Id]), 
+    CONSTRAINT [FK_OrderProductItems_Product] FOREIGN KEY ([ProductId]) REFERENCES [Products]([Id]), 
+    CONSTRAINT [FK_OrderProductItems_ProductSizeMapping] FOREIGN KEY ([ProductSizeMappingId]) REFERENCES [ProductSizeMappings]([Id])
+)

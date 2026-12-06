@@ -1,0 +1,22 @@
+
+export const OrderFormPdfTitle = {
+    patientId : "Patient ID",
+    orderEmail : "Order Email",
+    companyFacility : "Company / Facility",
+    salesRep : "Distributor / Sales Rep",
+    title : "Title",
+    address : "Address",
+    shippingSpeed : "Shipping Speed",
+    shippingInfo : "Shipping Info",
+    contactName : "Contact Name",
+    contactPhone : "Contact Phone",
+    note : "Notes",
+    description : "Description",
+    size : "Size",
+    qty : "Qty",
+    unitPrice : "Unit Price",
+    amount : "Amount",
+    total : "Total : ",
+    date: "Date: ",
+    deliveryDate : "Delivery Date",
+}

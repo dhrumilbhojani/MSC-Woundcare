@@ -1,0 +1,21 @@
+﻿CREATE TABLE [dbo].[WhiteLabels]
+(
+	[Id] BIGINT IDENTITY(1,1) PRIMARY KEY,
+    [UnqGUID] UNIQUEIDENTIFIER NOT NULL DEFAULT NEWID(),
+    [Name] NVARCHAR(200) NOT NULL,
+    [Domain] NVARCHAR(100) NULL,
+    [MainDomain] NVARCHAR(200) NULL,
+    [LogoUrl] NVARCHAR(500) NULL,
+    [FaviconIconUrl] NVARCHAR(500) NULL,
+    [SenderEmail] NVARCHAR(500) NULL,
+    [BCCEmailAddress] NVARCHAR(500) NULL,
+    [CCEmailAddress] NVARCHAR(500) NULL,
+    [TopLevelDomain] NVARCHAR(100) NULL,
+    [ReplyTo] NVARCHAR(500) NULL,
+    [CreatedBy] UNIQUEIDENTIFIER NULL,
+    [CreatedOn] DATETIME NOT NULL DEFAULT (GETUTCDATE()),
+    [IsActive] BIT NOT NULL DEFAULT (1),
+    [UpdatedBy] UNIQUEIDENTIFIER NULL,
+    [UpdatedOn] DATETIME NULL,
+    [IsDeleted] BIT NOT NULL DEFAULT (0)
+)

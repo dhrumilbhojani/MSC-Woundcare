@@ -1,0 +1,10 @@
+{
+  "files": [],
+   "compilerOptions": {
+    "types": ["@types/crypto-js", "node"],
+  },
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}

@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.2" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WoundcarePriorAuth.Data.Contracts\WoundcarePriorAuth.Data.Contracts.csproj" />
+    <ProjectReference Include="..\WoundcarePriorAuth.Data\WoundcarePriorAuth.Data.csproj" />
+  </ItemGroup>
+
+</Project>

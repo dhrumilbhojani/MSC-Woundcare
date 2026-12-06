@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+/* Custom scrollbar for WebKit-based browsers */
+::-webkit-scrollbar {
+    width: 8px;
+    /* width of the scrollbar */
+    height: 8px;
+    /* height of the horizontal scrollbar */
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    /* light grey thumb */
+    border-radius: 10px;
+    /* rounded corners */
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    /* very light track color */
+    border-radius: 10px;
+    /* rounded track */
+}
+
+::-webkit-scrollbar-button {
+    display: none;
+    /* Hide the scrollbar buttons (arrows) */
+}
+
+/* This rule targets highlighted text across the entire document */
+::selection {
+    background-color: var(--primary-lighter);
+}
+
+/* For compatibility with older Firefox versions */
+::-moz-selection {
+    background-color: var(--primary-lighter);
+}
+
+
+@font-face {
+    font-family: "Oswald";
+    src: url("./assets/fonts/Oswald-Bold.ttf") format("truetype");
+}
+
+body {
+    position: relative;
+    z-index: 0;
+
+    &::after {
+        content: "";
+        position: fixed;
+        bottom: -34%;
+        left: -25%;
+        background: radial-gradient(50% 50% at 50% 50%, rgba(29, 78, 216, 0.25) 0%, rgba(191, 215, 255, 0) 100%);
+        width: max(450px, 52vw);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        z-index: -1;
+        opacity: 0.75;
+    }
+
+    &::before {
+        content: "";
+        position: fixed;
+        top: -5%;
+        right: -23%;
+        background: radial-gradient(50% 50% at 50% 50%, rgba(29, 78, 216, 0.25) 0%, rgba(210, 228, 255, 0) 100%);
+        width: max(380px, 45vw);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        z-index: -1;
+        opacity: 0.75;
+    }
+
+    #root {
+        &::before {
+            content: "";
+            position: fixed;
+            top: -20%;
+            left: -12%;
+            background: radial-gradient(37.12% 37.12% at 50% 50%,
+                    rgba(29, 78, 216, 0.15) 0%,
+                    rgba(210, 228, 255, 0) 100%);
+            width: max(260px, 32vw);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0.75;
+        }
+    }
+
+    .cm-logo {
+        max-height: 92px;
+        object-fit: contain;
+        width: 100%;
+    }
+
+    .cm-logo-icon {
+        max-height: 48px;
+        object-fit: contain;
+        width: 100%;
+    }
+
+    .cm-success-wrapper {
+        position: relative;
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 70%;
+            aspect-ratio: 1;
+            background: radial-gradient(50% 50% at 50% 50%, #ffffff 0%, #ffffff 50.48%, rgba(255, 255, 255, 0) 100%);
+            z-index: -1;
+            border-radius: 50%;
+        }
+    }
+
+    @media screen and (min-width: 2160px) {
+        &::after {
+            bottom: -34%;
+            left: -10%;
+        }
+
+        &::before {
+            top: -10%;
+            right: -15%;
+        }
+
+        #root {
+            &::before {
+                top: -20%;
+                left: 0;
+            }
+        }
+    }
+}
